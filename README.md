@@ -1,6 +1,6 @@
 # EdgeToDoPanel
 
-Windows에서 일정, 반복 일정, 알림, 출퇴근 확인, 바탕화면 위젯을 빠르게 관리하는 EdgeTodoPanel의 **공개 배포 저장소**입니다.
+Windows에서 일정, 반복 일정, 알림, 출퇴근 확인, 바탕화면 위젯을 빠르게 관리하는 EdgeToDoPanel의 **공개 배포 저장소**입니다.
 
 ## 다운로드 및 업데이트
 
@@ -20,6 +20,6 @@ Windows에서 일정, 반복 일정, 알림, 출퇴근 확인, 바탕화면 위�
 
 ## 권리 고지
 
-Copyright © EdgeTodoPanel contributors. All rights reserved.
+Copyright © EdgeToDoPanel contributors. All rights reserved.
 
 이 저장소에는 오픈소스 라이선스가 부여되지 않습니다. 소스 코드의 공개, 재배포 또는 사용 권한을 의미하지 않으며, 제공되는 설치 파일은 본 저장소의 Release 안내에 따라 사용할 수 있습니다.
